@@ -1,0 +1,19 @@
+{
+  "branding": {
+    "name": "LunaVerse",
+    "tagline": "Comunitate premium pentru gaming, creatori și povești vizuale."
+  },
+  "features": {
+    "registrationEnabled": true,
+    "discordLoginEnabled": true,
+    "email2FAEnabled": true,
+    "privateProfilesEnabled": true
+  },
+  "auth": {
+    "smtp": {
+      "host": "smtp.example.com",
+      "port": 587,
+      "from": "noreply@luna-verse.ro"
+    }
+  }
+}
